@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>My Portfolio</title></head>
+<body>
+  <h1>My Projects</h1>
+  <ul>
+    {% for project in projects %}
+      <li>
+        <strong>{{ project.title }}</strong> - {{ project.description }}
+        <a href="{{ project.link }}">View</a>
+      </li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
